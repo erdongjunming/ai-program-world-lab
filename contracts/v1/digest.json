@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "contract_digest": "sha256:5d64f2f0b576b5f1d841bdc817c0c8097982a3aa7cd570e5ffd30cf989a98aa5",
+  "behavior_file": "docs/plan-v1/01-contract.md",
+  "behavior_sha256": "5d208097d6ebdd8b074f761acc4e085f4727d2bf58497fe08bd57e923ce085fa",
+  "file_sha256": {
+    "golden.json": "0e428baa3fd5939b86259c24254eb538b54a0ad9c5b85905e3020c96fb573058",
+    "ports.pyi": "88e37d955e15766e5836415a0aeffde790fc013dedfee4c66c664e2355738dd2",
+    "schema.json": "87c881b92152bcf0c777165cf6e042ee49ee709a0aa97e72508a4c1c97160380",
+    "types.pyi": "c0e6609da774d79bc3e6ac099dc93f7b9671e393fc909cd8aced151bbd7bc9c5"
+  }
+}

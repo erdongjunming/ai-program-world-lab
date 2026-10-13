@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "world-model-lab"
+version = "0.1.0"
+description = "Deterministic program-world experiments with independent verification"
+requires-python = ">=3.14,<3.15"
+dependencies = ["jsonschema==4.25.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "mypy>=1.15"]
+
+[project.scripts]
+world-model-lab = "world_model_lab.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"world_model_lab" = ["py.typed"]
+"world_model_lab.contracts" = ["*.json", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.mypy]
+python_version = "3.14"
+strict = true
+ignore_missing_imports = true
